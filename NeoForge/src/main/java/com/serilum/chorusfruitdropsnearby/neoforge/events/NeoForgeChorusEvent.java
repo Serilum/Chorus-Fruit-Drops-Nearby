@@ -1,7 +1,7 @@
 package com.serilum.chorusfruitdropsnearby.neoforge.events;
 
 import com.serilum.chorusfruitdropsnearby.events.ChorusEvent;
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;

@@ -2,8 +2,8 @@ package com.serilum.chorusfruitdropsnearby;
 
 import com.serilum.chorusfruitdropsnearby.events.ChorusEvent;
 import com.serilum.chorusfruitdropsnearby.util.Reference;
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;

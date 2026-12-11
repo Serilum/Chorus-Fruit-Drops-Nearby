@@ -2,8 +2,8 @@ package com.serilum.chorusfruitdropsnearby;
 
 import com.serilum.chorusfruitdropsnearby.forge.events.ForgeChorusEvent;
 import com.serilum.chorusfruitdropsnearby.util.Reference;
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
